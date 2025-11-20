@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AdindaRyanda</title>
+
+<style>
+/* ---------------- GLOBAL ---------------- */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+section {
+    padding: 80px 20px;
+}
+h1, h2, h3 {
+    margin: 0;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navbar {
+    width: 100%;
+    background: #fdd5dc;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 50;
+}
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #d7508f;
+    letter-spacing: 2px;
+}
+.navbar ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.navbar a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+}
+.hamburger {
+    display: none;
+    font-size: 28px;
+}
+
+/* ---------------- HERO ---------------- */
+.hero {
+    padding-top: 120px;
+    text-align: center;
+    background: #fff1f5;
+}
+.hero img {
+    width: 280px;
+    border-radius: 20px;
+}
+.hero h1 {
+    color: #d7508f;
+    font-size: 42px;
+    margin-top: 20px;
+}
+.btn {
+    margin-top: 20px;
+    padding: 14px 26px;
+    background: #5cc4c4;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ---------------- GALERI FOTO ---------------- */
+.gallery {
+    background: #fff7fb;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 32px;
+    color: #d7508f;
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.25s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* ---------------- ABOUT OWNER ---------------- */
+.owner {
+    background: #ffb278;
+    text-align: left;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.owner img {
+    width: 260px;
+    border-radius: 50%;
+}
+.owner-text {
+    max-width: 400px;
+}
+.owner-text h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.owner-text p {
+    color: white;
+    line-height: 1.6;
+}
+.owner .btn {
+    background: #ff69b4;
+}
+
+/* ---------------- WHY SECTION ---------------- */
+.why {
+    text-align: center;
+    background: #ffffff;
+}
+.why-icons {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+.icon-box {
+    text-align: center;
+    width: 150px;
+}
+.icon-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: auto;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.owner.reverse {
+    flex-direction: row-reverse;
+}
+
+
+
+/* ---------------- OFFERINGS ---------------- */
+.offerings {
+    background: #a6ddd5;
+    text-align: center;
+}
+.offerings h2 {
+    color: white;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        background: #fdd5dc;
+        padding: 20px;
+        width: 100%;
+        position: absolute;
+        top: 70px;
+        left: 0;
+    }
+    .hamburger {
+        display: block;
+        cursor: pointer;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ---------------- NAV ---------------- -->
+<div class="navbar">
+    <div class="logo">Happy Birthday</div>
+</div>
+
+<!-- ---------------- HERO ---------------- -->
+<section class="hero">
+    <img src="images/kaka1.jpg" />
+    <h1>Adinda Ryanda S.kom</h1>
+    <button class="btn">21 November 2025</button>
+</section>
+
+<!-- ---------------- GALERI FOTO KENANGAN ---------------- -->
+<section class="gallery">
+    <h2>Foto Foto Aib</h2>
+
+    <div class="gallery-grid">
+        <img src="images/kaka2.jpg" alt="Foto kenangan 1">
+        <img src="images/kaka3.jpg" alt="Foto kenangan 2">
+        <img src="images/kaka4.jpg" alt="Foto kenangan 3">
+        <img src="images/kaka5.jpg" alt="Foto kenangan 4">
+        <img src="images/kaka6.jpg" alt="Foto kenangan 5">
+        <img src="images/kaka7.jpg" alt="Foto kenangan 6">
+    </div>
+</section>
+
+
+<!-- ---------------- Ibu ---------------- -->
+<section class="owner">
+    <img src="images/kaka8.jpg" />
+
+    <div class="owner-text">
+        <h2>From Your Mother</h2>
+        <p>
+            Sejak pertama kali Ibu memelukmu, Ibu tahu hidup Ibu tidak akan pernah sama lagi.
+            Kamu tumbuh menjadi gadis yang kuat, lembut hatinya, penuh cinta, dan selalu membawa cahaya ke dalam keluarga kita.
+
+            Ibu bangga melihat bagaimana kamu berjuang, belajar, dan menjadi pribadi yang semakin dewasa.
+            Terima kasih sudah menjadi anak yang selalu membuat Ibu tersenyum,
+            yang membuat setiap hari Ibu lebih berarti hanya dengan kehadiranmu.
+        </p>
+        <button class="btn">Jaya Jaya Jaya</button>
+    </div>
+</section>
+
+<!-- ---------------- Bapa ---------------- -->
+<section class="owner reverse">
+    <img src="images/kaka10.jpg" />
+
+    <div class="owner-text">
+        <h2>From Your Father</h2>
+        <p>
+            Hari ini Bapak cuma mau kamu bahagia.
+            Semoga semua keinginanmu pelan-pelan tercapai,
+            kesehatanmu selalu dijaga,
+            dan langkahmu selalu dimudahkan.
+            Ingat, apa pun yang kamu kerjakan dan ke mana pun kamu pergi,
+            Bapak selalu ada buat kamu.
+            Selamat ulang tahun, kak.
+            Semoga dipenuhi hal-hal baik yang di impikan. 🎂💛✨
+        </p>
+        <button class="btn">Pesan dari Ayah</button>
+    </div>
+</section>
+
+<!-- ---------------- Me ---------------- -->
+<section class="owner">
+    <img src="images/kaka11.jpg" />
+
+    <div class="owner-text">
+        <h2>From Your Brother</h2>
+        <p>
+            Tidak ada kalimat yang bisa diungkapkan.......
+        </p>
+        <button class="btn">Jaya Jaya Jaya</button>
+    </div>
+</section>
+
+
+<!-- ---------------- WHY ---------------- -->
+<section class="why">
+    <h2>Your Family</h2>
+
+    <div class="why-icons">
+        <div class="icon-box">
+            <img class="icon-image" src="images/kaka9.jpg" alt="Foto Kakak 1">
+            <p>Your Brother</p>
+        </div>
+
+        <div class="icon-box">
+            <img class="icon-image" src="images/kaka13.jpg" alt="Foto Kakak 2">
+            <p>Your Mother</p>
+        </div>
+
+        <div class="icon-box">
+            <img class="icon-image" src="images/kaka12.jpg" alt="Foto Kakak 3">
+            <p>Your Father</p>
+        </div>
+    </div>
+</section>
+
+<!-- ---------------- OFFERINGS ---------------- -->
+<section class="offerings">
+    <h2>Alhamdulillah 26 Tahun...............</h2>
+</section>
+
+<script>
+function toggleMenu() {
+    const menu = document.getElementById("navMenu");
+    menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+}
+</script>
+
+</body>
+</html>
